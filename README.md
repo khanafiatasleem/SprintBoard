@@ -512,3 +512,10 @@ By combining React, Spring Boot, SQLite, JWT authentication and scheduled backgr
 
 ### ✅ Task Management
 ![Tasks](screenshots/tasks.png)
+
+
+## 🎥 Project Demo
+
+Watch the complete voice-narrated demonstration:
+
+[▶ Watch SprintBoard Demo](<Demo Video/SprintBoard demo.mp4>)
