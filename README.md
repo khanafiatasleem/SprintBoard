@@ -508,7 +508,7 @@ By combining React, Spring Boot, SQLite, JWT authentication and scheduled backgr
 ![Projects](screenshots/projects.png)
 
 ### 📝 User Stories
-![User Stories](screenshots/usestories.png)
+![User Stories](screenshots/user-stories.png)
 
 ### ✅ Task Management
 ![Tasks](screenshots/tasks.png)
