@@ -520,6 +520,6 @@ Watch the complete voice-narrated demonstration:
 
 ## 🎥 Project Demo
 
-[▶ Watch SprintBoard Demo](<Demo Video/Sprintboard_Demo.mp4>)
+[▶ Watch SprintBoard Demo](<Demo Video/Sprintboard-Demo.mp4>)
 
 The demonstration covers the technology stack, dashboard, project management, user stories, task management, and background notifications.
