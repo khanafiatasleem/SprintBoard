@@ -519,3 +519,4 @@ By combining React, Spring Boot, SQLite, JWT authentication and scheduled backgr
 Watch the complete voice-narrated demonstration:
 
 [▶ Watch SprintBoard Demo](<Demo Video/SprintBoard demo.mp4>)
+The demonstration covers the technology stack, dashboard, project management, user stories, task management, and background notifications.
