@@ -1,0 +1,69 @@
+
+# ==============================
+# Java / Spring Boot
+# ==============================
+*.class
+*.jar
+*.war
+*.ear
+target/
+build/
+.gradle/
+
+# ==============================
+# Spring Boot / Local Config
+# ==============================
+application-local.properties
+application-secret.properties
+*.log
+logs/
+
+# ==============================
+# Database
+# ==============================
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# ==============================
+# Environment Variables / Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Node.js / React / Vite
+# ==============================
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ==============================
+# IDE / Editor
+# ==============================
+.idea/
+*.iml
+.vscode/
+
+# ==============================
+# Operating System
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Backup Files
+# ==============================
+frontend-backup/
+*.bak
+*.tmp
+# Local debugging files
+backend/auth
+backend/build-error.txt
